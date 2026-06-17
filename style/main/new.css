@@ -1,0 +1,34 @@
+
+.new {
+    background: #ededed;
+}
+
+.new-box {
+    display: flex;
+    gap: 30px;
+    align-items: center;
+}
+
+.new-box__right {
+
+}
+
+.new-right__title {
+    margin-bottom: 30px;
+}
+
+.new-right__math {
+
+}
+
+@media  (max-width: 1170px) {
+    .new-box {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 560px) {
+    .new-left__photo {
+        width: 100%;
+    }
+}
